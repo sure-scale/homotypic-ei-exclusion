@@ -1,5 +1,7 @@
 # Homotypic E/I spacing in spatial Dale's-law networks
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24684449.svg)](https://doi.org/10.5281/zenodo.24684449)
+
 A small numerical study. In a network of excitatory (E) and inhibitory (I) neurons wired by distance, does it matter **whether regular spacing is imposed on the whole population, or separately within each cell type?**
 
 - **1-SHU:** one stealthy hyperuniform point set, with E/I labels assigned at random.
@@ -268,6 +270,14 @@ Before publication, an audit pass made these changes and regenerated every resul
 - no independent re-implementation;
 - no comparison against published results;
 - no analytical treatment of the spectra.
+
+## Citation
+
+If you use this code, please cite the Zenodo archive:
+
+> Watson, N. (2026). *Homotypic E/I spacing in spatial Dale's-law networks* (v1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24684450
+
+That DOI points to the v1.0 snapshot. To cite whichever release is newest, use the all-versions DOI [10.5281/zenodo.24684449](https://doi.org/10.5281/zenodo.24684449). The same metadata is in [`CITATION.cff`](CITATION.cff), which GitHub's "Cite this repository" button reads.
 
 ## License
 
