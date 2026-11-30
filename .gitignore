@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Smoke-test outputs (python <script> --fast); the full-run outputs are committed
+results/*_fast.json
+figures/*_fast.png
+
+# Local archive of pre-audit scripts and outputs
+_pre_audit/

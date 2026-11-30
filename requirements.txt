@@ -1,0 +1,6 @@
+# Tested with Python 3.12.5, numpy 2.5.5, scipy 1.18.1, matplotlib 3.11.2 (Apple M3 Pro).
+# Other versions / BLAS builds should run, but optimiser and eigensolver output can
+# differ in the last digits, so per-seed numbers may not match results/ exactly.
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.6
