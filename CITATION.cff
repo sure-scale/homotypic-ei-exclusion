@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "Homotypic E/I spacing in spatial Dale's-law networks"
+abstract: >-
+  Numerical study comparing spatial layouts of excitatory (E) and inhibitory (I)
+  neurons in distance-wired Dale's-law networks: a single stealthy hyperuniform
+  point set with random E/I labels versus separate same-type (homotypic)
+  short-range exclusion, with Fourier-optimised, crystalline, bidisperse and
+  E-I soma-exclusion controls. Measures leading-eigenvalue scaling with network
+  size, Bernoulli-sparse wiring, a 3D torus, rate-reservoir memory capacity and
+  NARMA-5, and a current-based LIF network with and without rate matching.
+  Three deterministic Python scripts with full-run JSON results and figures;
+  known limitations are documented in the README.
+authors:
+  - family-names: Watson
+    given-names: Nick
+repository-code: "https://github.com/sure-scale/homotypic-ei-exclusion"
+license: MIT
+version: "1.0"
+date-released: "2026-11-30"
+keywords:
+  - computational neuroscience
+  - excitatory-inhibitory networks
+  - Dale's law
+  - hyperuniformity
+  - spatial networks
+  - random matrix spectra
+  - reservoir computing
+  - leaky integrate-and-fire
